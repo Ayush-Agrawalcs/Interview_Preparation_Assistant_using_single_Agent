@@ -1,0 +1,33 @@
+TCP vs UDP
+
+TCP and UDP are transport layer protocols.
+
+TCP:
+- Connection-oriented
+- Reliable
+- Error checking
+- Slower
+
+UDP:
+- Connectionless
+- Faster
+- Less reliable
+- No guaranteed delivery
+
+TCP Use Cases:
+- Web browsing
+- Email
+- File transfer
+
+UDP Use Cases:
+- Video streaming
+- Online gaming
+- VoIP
+
+Interview Questions:
+
+1. What is TCP?
+2. What is UDP?
+3. Difference between TCP and UDP?
+4. Why is UDP faster?
+5. Which protocol is used for video streaming?

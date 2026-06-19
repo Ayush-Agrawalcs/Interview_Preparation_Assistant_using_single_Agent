@@ -1,0 +1,27 @@
+Arrays
+
+An array is a linear data structure that stores elements in contiguous memory locations. Each element can be accessed using its index.
+
+Advantages:
+- Fast access using index
+- Easy traversal
+- Efficient memory usage
+
+Disadvantages:
+- Fixed size
+- Insertion and deletion can be costly
+
+Common Operations:
+- Traversal
+- Insertion
+- Deletion
+- Searching
+- Sorting
+
+Interview Questions:
+
+1. What is an array?
+2. Difference between array and linked list?
+3. What is the time complexity of accessing an element in an array?
+4. What are the advantages of arrays?
+5. When should arrays be preferred over linked lists?

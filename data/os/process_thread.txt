@@ -1,0 +1,28 @@
+Processes and Threads
+
+A process is an independent program in execution. Each process has its own memory space and resources.
+
+A thread is the smallest unit of execution within a process. Multiple threads can exist within a single process and share memory.
+
+Advantages of Threads:
+- Faster execution
+- Better resource utilization
+- Improved responsiveness
+
+Differences:
+
+Process:
+- Separate memory
+- Higher overhead
+
+Thread:
+- Shared memory
+- Lower overhead
+
+Interview Questions:
+
+1. What is a process?
+2. What is a thread?
+3. Difference between process and thread?
+4. Why are threads faster?
+5. What is multithreading?

@@ -1,0 +1,25 @@
+SQL Joins
+
+SQL joins are used to combine rows from two or more tables based on a related column.
+
+Types of Joins:
+
+Inner Join:
+Returns matching records from both tables.
+
+Left Join:
+Returns all records from the left table and matching records from the right table.
+
+Right Join:
+Returns all records from the right table and matching records from the left table.
+
+Full Join:
+Returns all matching and non-matching records from both tables.
+
+Interview Questions:
+
+1. What is an INNER JOIN?
+2. Difference between INNER JOIN and LEFT JOIN?
+3. What is a SELF JOIN?
+4. What is a CROSS JOIN?
+5. When would you use a FULL JOIN?

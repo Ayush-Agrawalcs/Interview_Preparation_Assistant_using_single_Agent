@@ -1,0 +1,23 @@
+Tell Me About Yourself
+
+This is one of the most common HR interview questions.
+
+A good answer should include:
+
+1. Introduction
+2. Education
+3. Skills
+4. Projects
+5. Career Goals
+
+Example:
+
+My name is Ayush Agrawal. I am currently pursuing a B.Tech in Computer Science with specialization in Artificial Intelligence and Machine Learning. I have worked on projects such as AI chatbots, recommendation systems, and machine learning applications. I am passionate about software development and AI technologies. I am currently looking for opportunities where I can apply my technical skills and continue learning.
+
+Interview Questions:
+
+1. Tell me about yourself.
+2. Why should we hire you?
+3. What are your strengths?
+4. What are your weaknesses?
+5. Where do you see yourself in five years?
